@@ -1,0 +1,31 @@
+MAGIC GAMMA TELESCOPE - SELECCION DE 10000 REGISTROS
+
+Fuente: Bock, R. (2004). UCI Machine Learning Repository.
+https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope
+DOI: https://doi.org/10.24432/C52C8B
+Licencia: Creative Commons Attribution 4.0 (CC BY 4.0).
+
+El dataset original contiene 19020 registros de eventos simulados mediante
+Monte Carlo y 10 variables. Se eliminaron caracteristicas duplicadas antes
+de seleccionar 10000 registros con muestreo estratificado y semilla 42.
+El CSV tiene un encabezado y exactamente 10000 filas de datos.
+Clases: g = gamma (senal); h = hadron (fondo).
+Seleccion: 6523 gamma y 3477 hadron.
+
+Columnas:
+fLength: eje mayor del patron de luz (mm).
+fWidth: eje menor del patron de luz (mm).
+fSize: logaritmo decimal de la suma de fotones.
+fConc: proporcion de los dos pixeles con mayor contenido.
+fConc1: proporcion del pixel con mayor contenido.
+fAsym: asimetria respecto al centro (mm).
+fM3Long: raiz cubica del tercer momento longitudinal (mm).
+fM3Trans: raiz cubica del tercer momento transversal (mm).
+fAlpha: angulo del eje principal respecto al origen (grados).
+fDist: distancia del origen al centro del patron (mm).
+clase: g o h.
+
+Separacion: 8000 registros de entrenamiento y 2000 de prueba.
+El escalado se ajusta dentro de cada particion de validacion cruzada.
+KNN elige K y tipo de voto con 3 particiones y ROC-AUC.
+Estos datos son una simulacion publicada; no son observaciones nuevas.
