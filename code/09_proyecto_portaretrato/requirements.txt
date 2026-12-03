@@ -1,0 +1,17 @@
+# Instalar con:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+torch
+torchvision
+transformers
+sentencepiece
+sacremoses
+spandrel
+gradio
+imageio-ffmpeg
+mediapipe
+opencv-contrib-python<5   # OpenCV 5 ya no trae algunos módulos; mediapipe instala la 5 si no se fija
+numpy
+scipy
+pillow
+huggingface_hub
